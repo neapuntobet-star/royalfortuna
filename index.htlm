@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Royal Fortuna</title>
+
+<style>
+:root {
+    --gold: #d4af37;
+    --gold-light: #f5dfa0;
+    --black: #080b0d;
+    --card: #141719;
+    --white: #f4f1e8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: var(--white);
+    background: radial-gradient(
+        ellipse at top,
+        #252728 0%,
+        #0c0f11 45%,
+        #050607 100%
+    );
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+header {
+    text-align: center;
+    padding: 15px 0 30px;
+}
+
+.logo {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 35px #d4af3720;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 6vw, 46px);
+    letter-spacing: 5px;
+    color: var(--gold-light);
+    margin: 20px 0 10px;
+}
+
+header p {
+    color: #bcb8af;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.separator {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+        90deg, transparent, var(--gold), transparent
+    );
+    margin: 15px 0 30px;
+}
+
+.contact {
+    background: linear-gradient(135deg, #1c1e20, #101214);
+    border: 1px solid #a58a45;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: var(--gold-light);
+    font-size: 24px;
+}
+
+.contact p {
+    color: #bcb8af;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    padding: 14px 22px;
+    border-radius: 9px;
+    background: linear-gradient(
+        135deg, #f2d98a, #c6a04b, #e5c573
+    );
+    color: #111;
+    transition: all 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 25px #d4af3740;
+}
+
+.contact .btn {
+    display: inline-block;
+    min-width: 230px;
+    margin-top: 10px;
+}
+
+.section-title {
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.platforms {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.platform-card {
+    background: linear-gradient(145deg, #202325, #101214);
+    border: 1px solid #806b37;
+    padding: 35px 25px;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.platform-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-light);
+    box-shadow: 0 8px 30px #d4af3715;
+}
+
+.platform-icon {
+    font-size: 36px;
+    color: var(--gold);
+}
+
+.platform-card h3 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    letter-spacing: 3px;
+    color: var(--gold-light);
+    margin: 18px 0 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 10px 15px;
+    font-size: 12px;
+    color: #858585;
+    line-height: 1.8;
+}
+
+@media (max-width: 550px) {
+    .container {
+        padding: 20px 16px;
+    }
+
+    .platforms {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .platform-card {
+        padding: 25px 20px;
+    }
+
+    .contact .btn {
+        width: 100%;
+        min-width: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <header>
+        <img
+            src="logo.webp"
+            alt="Royal Fortuna"
+            class="logo"
+        >
+
+        <h1>ROYAL FORTUNA</h1>
+
+        <p>Bienvenidos a Royal Fortuna.</p>
+    </header>
+
+    <div class="separator"></div>
+
+    <section class="contact">
+        <h2>✦ Atención al cliente</h2>
+
+        <p>
+            Consultá nuestra línea oficial de atención
+            para recibir asistencia.
+        </p>
+
+        <a
+            class="btn"
+            href="https://wa.me/5493795102536?text=Hola%2C%20necesito%20informaci%C3%B3n."
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Contactar por WhatsApp
+        </a>
+    </section>
+
+    <h2 class="section-title">
+        NUESTRAS PLATAFORMAS
+    </h2>
+
+    <section class="platforms">
+
+    <article class="platform-card">
+        <div class="platform-icon">♛</div>
+        <h3>PREDADOR</h3>
+
+        <a class="btn"
+           href="https://predadorr.vercel.app/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Abrir página
+        </a>
+    </article>
+
+    <article class="platform-card">
+        <div class="platform-icon">♛</div>
+        <h3>BET 30</h3>
+
+        <a class="btn"
+           href="https://bet30-links.keen-calf-7239.chatgpt.site/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Abrir página
+        </a>
+    </article>
+
+</section>
+
+    <footer>
+        <div class="separator"></div>
+
+        © 2026 ROYAL FORTUNA
+
+        <p>Exclusivo para mayores de 18 años.</p>
+    </footer>
+
+</main>
+
+</body>
+</html>
